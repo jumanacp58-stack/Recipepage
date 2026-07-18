@@ -1,0 +1,144 @@
+body {
+                background-color: rgb(243, 229, 216);
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                margin-top: 80px;
+                font-family: "Outfit" ,Serif ;
+                  
+            }
+            .container {
+                background-color: white;
+                max-width: 580px;
+                width: 100%;
+                height: auto;
+                border-radius: 17px;
+                padding-right:28px ;
+                padding-left:28px ;
+                padding-top: 28px;
+               
+               
+            }
+            .profile {
+                width: 100%;
+                border-radius: 12px ;
+                 margin-bottom: -1px;
+
+            }
+            .heading {
+                
+                margin-bottom: 2px;
+                font-family: "Young Serif" ,Serif ;
+            }
+
+            .first-para {
+                font-size: 14px;
+                color: grey;
+                line-height: 22px;
+              
+               
+               
+            }
+            .center{
+                background-color: rgb(255, 247, 252);
+                border-radius: 12px;
+                padding-bottom: 7px;
+                margin-top: 29px;
+                 padding-left:26px ;
+                padding-top: 4px;
+                
+            }
+            .sub-heading {
+                font-size: 19px;
+               
+                color: rgb(122, 40, 78);
+
+            }
+            .sub-para {
+                font-weight: 700;
+            }
+            
+            
+            .content{
+                font-family: "Young Serif" ,Serif ;
+                color:  rgb(133, 70, 50);
+                margin-top: 25px;
+                
+            }
+           .unorderd {
+            line-height: 34px;
+            color: grey;
+            font-size: 15px;
+            padding-left: 19px;
+           
+            
+           }
+           .unorderd li::marker {
+            color: rgb(133, 70, 50);
+            
+           }
+           .unorderd li {
+            padding-left: 19px;
+            
+           }
+.Preparation-time {
+    color: grey;
+    line-height: 29px;
+    padding-left: 19px;
+    font-size: 15px;
+}
+.Preparation-time li::marker {
+     color: rgb(122, 40, 78);
+}
+.Preparation-time li {
+    padding-left: 29px;
+}
+.Instructions   {
+    color: grey;
+    line-height: 26px;
+    font-size: 15px;
+    padding-left: 15px;
+}
+   
+.Instructions li {
+    padding-left: 12px;
+    margin-bottom: 7px;
+}
+.Instructions li::marker{
+    color: rgb(133, 70, 50);
+}
+hr {
+border-top: 1px solid rgb(199, 195, 195);
+margin-top: 30px;
+
+}
+.Table {
+    color: grey;
+    font-size: 15px;
+    margin-top: 6px;
+}
+.nutrition-table{
+    width: 100%;
+    border-collapse: collapse;
+}
+.nutrition-table td{
+    padding: 16px 0;
+    border-bottom: 1px solid rgb(222, 214, 214);
+}
+.nutrition-table tr:last-child td {
+    border-bottom: none;
+    padding-bottom: 46px;
+   
+}
+.nutrition-table td:last-child {
+    text-align: right;
+    font-weight: 600;
+ color: rgb(133, 70, 50);
+ padding-right: 195px;
+}
+.nutrition-table td:first-child {
+    color: grey;
+    padding-left: 24px;
+    
+}
+   
